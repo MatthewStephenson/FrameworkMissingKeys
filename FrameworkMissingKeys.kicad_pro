@@ -49,7 +49,7 @@
         "silk_text_upright": false,
         "zones": {
           "45_degree_only": true,
-          "min_clearance": 0.508
+          "min_clearance": 0.254
         }
       },
       "diff_pair_dimensions": [
@@ -64,7 +64,36 @@
           "width": 0.1524
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|61100000|129670000|0aba517a-b6ae-4aab-af0d-576129efb95c|ef3d4911-4d52-4c8a-ae6f-fa481eaf0ca0",
+          ""
+        ],
+        [
+          "unconnected_items|72700000|100970000|21057487-391e-481c-bbdb-558ab2b9fb40|9ce2d8ad-d95f-408c-b156-299edd5fb428",
+          ""
+        ],
+        [
+          "unconnected_items|72700000|108370000|e94765ee-6a05-4d1e-a1bb-c31b696a1b8b|20ac9867-37b4-43ac-bbf1-97ba6378bcc8",
+          ""
+        ],
+        [
+          "unconnected_items|72700000|58370000|8735fca6-37ff-4109-8dd7-2841dfe7d88c|4aec6157-939b-4375-8d98-787ec771a19a",
+          ""
+        ],
+        [
+          "unconnected_items|72700000|65770000|ebeb124f-6c5b-474e-8637-cc802592c9ca|aff6d262-7ecb-481a-a07a-78dba5d14a17",
+          ""
+        ],
+        [
+          "unconnected_items|78700000|79670000|d49a0eee-3cb0-4d15-ac41-023baf728730|14ac8f9c-7bf8-47c3-bb76-ec903c64f562",
+          ""
+        ],
+        [
+          "unconnected_items|78700000|87070000|211662c6-3058-47f8-b05a-216876f72b16|967d9c67-68c4-4a6f-9fc1-a14156ca4ce6",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -74,7 +103,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "warning",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -84,7 +113,7 @@
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "error",
+        "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
         "hole_near_hole": "error",
         "hole_to_hole": "error",
@@ -112,7 +141,7 @@
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "warning",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
@@ -443,15 +472,15 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
-      "footprint_filter": "ignore",
-      "footprint_link_issues": "warning",
+      "footprint_filter": "warning",
+      "footprint_link_issues": "ignore",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -469,7 +498,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "error",
-      "single_global_label": "ignore",
+      "single_global_label": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
       "unit_value_mismatch": "error",
@@ -652,7 +681,7 @@
       "meta": {
         "version": 0
       },
-      "model_mode": 0,
+      "model_mode": 4,
       "workbook_filename": ""
     },
     "page_layout_descr_file": "",

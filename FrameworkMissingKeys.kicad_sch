@@ -1546,7 +1546,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -2.032) (xy -2.54 -2.032)
+						(xy -1.27 -0.762) (xy -2.54 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1570,7 +1570,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 -2.032) (xy 5.08 -2.032)
+						(xy 3.81 -0.762) (xy 5.08 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1584,7 +1584,7 @@
 			(symbol "FrameworkOneKeyModule_0_1"
 				(polyline
 					(pts
-						(xy -5.08 3.302) (xy -5.08 6.096)
+						(xy -5.08 4.572) (xy -5.08 6.096)
 					)
 					(stroke
 						(width 0)
@@ -1595,9 +1595,9 @@
 					)
 				)
 				(arc
-					(start -5.08 3.302)
-					(mid -4.318 2.54)
-					(end -5.08 1.778)
+					(start -5.08 4.572)
+					(mid -4.318 3.81)
+					(end -5.08 3.048)
 					(stroke
 						(width 0)
 						(type default)
@@ -1608,19 +1608,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 1.778) (xy -5.08 -6.096)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -3.81 -2.794)
+						(xy -5.08 3.048) (xy -5.08 -6.096)
 					)
 					(stroke
 						(width 0)
@@ -1632,7 +1620,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 -2.032) (xy -5.08 -2.032)
+						(xy -3.81 0) (xy -3.81 -1.524)
 					)
 					(stroke
 						(width 0)
@@ -1644,7 +1632,19 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -2.794) (xy -2.54 -1.27) (xy -3.81 -2.032) (xy -2.54 -2.794)
+						(xy -3.81 -0.762) (xy -5.08 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.524) (xy -2.54 0) (xy -3.81 -0.762) (xy -2.54 -1.524)
 					)
 					(stroke
 						(width 0)
@@ -1655,7 +1655,7 @@
 					)
 				)
 				(circle
-					(center -0.762 -2.032)
+					(center -0.762 -0.762)
 					(radius 0.508)
 					(stroke
 						(width 0)
@@ -1691,7 +1691,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -0.762) (xy 1.27 1.016)
+						(xy 1.27 0.508) (xy 1.27 2.286)
 					)
 					(stroke
 						(width 0)
@@ -1714,7 +1714,7 @@
 					)
 				)
 				(circle
-					(center 3.302 -2.032)
+					(center 3.302 -0.762)
 					(radius 0.508)
 					(stroke
 						(width 0)
@@ -1726,7 +1726,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 -0.762) (xy -1.27 -0.762)
+						(xy 3.81 0.508) (xy -1.27 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1738,7 +1738,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.842 2.54) (xy -2.794 2.54) (xy -5.842 2.54)
+						(xy 5.842 3.81) (xy -2.794 3.81) (xy -5.842 3.81)
 					)
 					(stroke
 						(width 0)
@@ -1751,7 +1751,7 @@
 			)
 			(symbol "FrameworkOneKeyModule_1_1"
 				(circle
-					(center -5.08 -2.032)
+					(center -5.08 -0.762)
 					(radius 0.254)
 					(stroke
 						(width 0)
@@ -1788,6 +1788,30 @@
 				)
 				(polyline
 					(pts
+						(xy 0.508 -2.54) (xy 2.794 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -5.08) (xy 0.508 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
 						(xy 0.508 -5.08) (xy 2.794 -5.08)
 					)
 					(stroke
@@ -1796,6 +1820,17 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+				(circle
+					(center 0.508 -5.08)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
 					)
 				)
 				(polyline
@@ -1812,7 +1847,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 2.54) (xy 5.08 -2.032)
+						(xy 5.08 3.81) (xy 5.08 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1823,7 +1858,7 @@
 					)
 				)
 				(circle
-					(center 5.08 2.54)
+					(center 5.08 3.81)
 					(radius 0.254)
 					(stroke
 						(width 0)
@@ -1834,7 +1869,7 @@
 					)
 				)
 				(pin passive line
-					(at -12.7 2.54 0)
+					(at -12.7 3.81 0)
 					(length 2.54)
 					(name "ROW"
 						(effects
@@ -1925,7 +1960,7 @@
 					)
 				)
 				(pin passive line
-					(at 12.7 2.54 180)
+					(at 12.7 3.81 180)
 					(length 2.54)
 					(name "ROW"
 						(effects
@@ -1943,7 +1978,7 @@
 					)
 				)
 				(pin power_in line
-					(at 12.7 -5.08 180)
+					(at 12.7 -2.54 180)
 					(length 2.54)
 					(name "LED_5V"
 						(effects
@@ -1963,7 +1998,6 @@
 				(pin power_in line
 					(at 12.7 -5.08 180)
 					(length 2.54)
-					(hide yes)
 					(name "LED_5V"
 						(effects
 							(font
@@ -4761,16 +4795,88 @@
 		(uuid "f74f704b-a1f8-414d-a3d8-f3b6370fc2c7")
 	)
 	(no_connect
+		(at 187.96 107.95)
+		(uuid "13d7ef85-1454-495e-8068-b52f42e43ea9")
+	)
+	(no_connect
+		(at 187.96 110.49)
+		(uuid "1ac42301-0416-41ea-9b51-87f366e96696")
+	)
+	(no_connect
+		(at 187.96 133.35)
+		(uuid "1c3abf8a-3d76-44fe-9f20-60a5be7ab3e6")
+	)
+	(no_connect
 		(at 177.8 102.87)
 		(uuid "1f690d70-1864-4ce4-8b7f-e6c40f419389")
+	)
+	(no_connect
+		(at 187.96 130.81)
+		(uuid "2541575d-c331-4473-977d-2dbfa346c94b")
 	)
 	(no_connect
 		(at 177.8 115.57)
 		(uuid "2b27cce2-5982-437d-a998-b0f327c34bb5")
 	)
 	(no_connect
+		(at 177.8 100.33)
+		(uuid "3b2e67d8-bf29-4872-a424-e3bc45a95aea")
+	)
+	(no_connect
+		(at 177.8 72.39)
+		(uuid "516520fc-2fc3-49f4-9149-56fc80426a53")
+	)
+	(no_connect
+		(at 260.35 149.86)
+		(uuid "6450824b-bc00-4036-8c17-d4af2c57baed")
+	)
+	(no_connect
+		(at 177.8 85.09)
+		(uuid "66d6ae67-59e5-4c65-b66d-8d2d3e7b283e")
+	)
+	(no_connect
+		(at 177.8 95.25)
+		(uuid "68a13983-9f91-4c44-b072-d30bb8b821ed")
+	)
+	(no_connect
+		(at 187.96 135.89)
+		(uuid "7cd9cd88-56be-4545-b48f-9aed122ca283")
+	)
+	(no_connect
+		(at 187.96 128.27)
+		(uuid "9b3455c5-b6fb-43db-af47-2d1cadcccd56")
+	)
+	(no_connect
+		(at 187.96 64.77)
+		(uuid "9b47e12a-bfb9-4e02-8796-ceeb73ccabb9")
+	)
+	(no_connect
+		(at 267.97 85.09)
+		(uuid "a129030d-2693-4497-98fe-c777d708dbca")
+	)
+	(no_connect
+		(at 229.87 54.61)
+		(uuid "a4f83c9c-cf15-4436-ab89-57879ed3b873")
+	)
+	(no_connect
+		(at 187.96 67.31)
+		(uuid "bfe16d6a-e843-4f63-8f3e-a1a8e4da7f73")
+	)
+	(no_connect
+		(at 177.8 77.47)
+		(uuid "c230f718-b1cf-40d6-b336-04da19250c4d")
+	)
+	(no_connect
 		(at 177.8 97.79)
 		(uuid "c3796e0c-ccab-4474-90c6-3e12ccf7fbe4")
+	)
+	(no_connect
+		(at 226.06 105.41)
+		(uuid "da789e8f-d611-4207-b504-e2bff29dd7bd")
+	)
+	(no_connect
+		(at 187.96 105.41)
+		(uuid "e46fc02c-de93-45e3-9904-f881ec427dde")
 	)
 	(no_connect
 		(at 166.37 166.37)
@@ -4969,16 +5075,6 @@
 			(type default)
 		)
 		(uuid "14693d66-d431-4032-92a5-41e0b08a891a")
-	)
-	(wire
-		(pts
-			(xy 226.06 107.95) (xy 227.33 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "148ef7c3-78d5-4799-995b-55f7b6733506")
 	)
 	(wire
 		(pts
@@ -5669,6 +5765,16 @@
 			(type default)
 		)
 		(uuid "5aa0f489-b3a0-42df-a695-a244be19683a")
+	)
+	(wire
+		(pts
+			(xy 226.06 107.95) (xy 227.33 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af1725f-8b4b-4360-94a4-e8a654cc361c")
 	)
 	(wire
 		(pts
@@ -6702,6 +6808,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 107.95) (xy 227.33 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c936cd8c-8c67-4f5c-990d-a1f3360d1ae5")
+	)
+	(wire
+		(pts
 			(xy 208.28 38.1) (xy 208.28 36.83)
 		)
 		(stroke
@@ -6749,16 +6865,6 @@
 			(type default)
 		)
 		(uuid "cd927915-82eb-4345-85be-f61a6f79724a")
-	)
-	(wire
-		(pts
-			(xy 227.33 107.95) (xy 227.33 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdce272e-33e1-4e64-8d1f-689b4da4bfed")
 	)
 	(wire
 		(pts
@@ -7552,7 +7658,7 @@
 	)
 	(global_label "KEY1"
 		(shape input)
-		(at 229.87 49.53 0)
+		(at 229.87 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7562,7 +7668,7 @@
 		)
 		(uuid "0a4dd045-7d1e-467d-95ea-a5af23a4763d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.5723 49.53 0)
+			(at 237.5723 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7574,7 +7680,7 @@
 	)
 	(global_label "KEY3"
 		(shape input)
-		(at 200.66 100.33 180)
+		(at 200.66 99.06 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7584,7 +7690,7 @@
 		)
 		(uuid "12cf8bec-c218-4e48-9dd6-1503a5c74cf0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 192.9577 100.33 0)
+			(at 192.9577 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7596,7 +7702,7 @@
 	)
 	(global_label "KEY3"
 		(shape input)
-		(at 226.06 100.33 0)
+		(at 226.06 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7606,7 +7712,7 @@
 		)
 		(uuid "176e9482-ed25-45ae-ad08-fe42eb7862fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.7623 100.33 0)
+			(at 233.7623 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7618,7 +7724,7 @@
 	)
 	(global_label "KEY2"
 		(shape input)
-		(at 242.57 80.01 180)
+		(at 242.57 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7628,7 +7734,7 @@
 		)
 		(uuid "28a3b0bf-876f-416e-a138-27bc529a7d77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.8677 80.01 0)
+			(at 234.8677 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7750,7 +7856,7 @@
 	)
 	(global_label "KEY2"
 		(shape input)
-		(at 267.97 80.01 0)
+		(at 267.97 78.74 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7760,7 +7866,7 @@
 		)
 		(uuid "6d8ef947-cb18-4f60-9095-53f5291167cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.6723 80.01 0)
+			(at 275.6723 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7794,7 +7900,7 @@
 	)
 	(global_label "KEY4"
 		(shape input)
-		(at 234.95 144.78 180)
+		(at 234.95 143.51 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7804,7 +7910,7 @@
 		)
 		(uuid "77d16ef3-af41-46c1-97a1-bdcd4621fdb3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.2477 144.78 0)
+			(at 227.2477 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7904,7 +8010,7 @@
 	)
 	(global_label "KEY1"
 		(shape input)
-		(at 204.47 49.53 180)
+		(at 204.47 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7914,7 +8020,7 @@
 		)
 		(uuid "d3731bf5-fd3c-43c8-93dc-e9141f1ef375")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.7677 49.53 0)
+			(at 196.7677 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7926,7 +8032,7 @@
 	)
 	(global_label "KEY4"
 		(shape input)
-		(at 260.35 144.78 0)
+		(at 260.35 143.51 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7936,7 +8042,7 @@
 		)
 		(uuid "e85fa6ec-e764-4fa2-b548-04bd885527e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 268.0523 144.78 0)
+			(at 268.0523 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8398,71 +8504,6 @@
 			(project "FrameworkMissingKeys.kicad_pro"
 				(path "/e1225fe3-1add-4bf0-8592-1d94311392e6"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 132.08 163.83 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "128f431f-f956-46f7-b58e-0c472e879c0a")
-		(property "Reference" "#PWR024"
-			(at 132.08 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 132.08 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5f1a709c-3898-48d3-b512-1bd10d00ae2e")
-		)
-		(instances
-			(project "FrameworkMissingKeys.kicad_pro"
-				(path "/e1225fe3-1add-4bf0-8592-1d94311392e6"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -11537,6 +11578,71 @@
 			(project "FrameworkMissingKeys.kicad_pro"
 				(path "/e1225fe3-1add-4bf0-8592-1d94311392e6"
 					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 132.08 163.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7bb52a19-e562-45fc-9665-2bb3bf9cbbab")
+		(property "Reference" "#PWR024"
+			(at 132.08 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 132.08 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2131c2ca-b357-434a-a27b-f5eb5784744c")
+		)
+		(instances
+			(project "FrameworkMissingKeys"
+				(path "/e1225fe3-1add-4bf0-8592-1d94311392e6"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)

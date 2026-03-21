@@ -85,7 +85,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.27 -2.032) (xy -2.54 -2.032)
+					(xy -1.27 -0.762) (xy -2.54 -0.762)
 				)
 				(stroke
 					(width 0)
@@ -109,7 +109,7 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 -2.032) (xy 5.08 -2.032)
+					(xy 3.81 -0.762) (xy 5.08 -0.762)
 				)
 				(stroke
 					(width 0)
@@ -123,7 +123,7 @@
 		(symbol "FrameworkOneKeyModule_0_1"
 			(polyline
 				(pts
-					(xy -5.08 3.302) (xy -5.08 6.096)
+					(xy -5.08 4.572) (xy -5.08 6.096)
 				)
 				(stroke
 					(width 0)
@@ -134,9 +134,9 @@
 				)
 			)
 			(arc
-				(start -5.08 3.302)
-				(mid -4.318 2.54)
-				(end -5.08 1.778)
+				(start -5.08 4.572)
+				(mid -4.318 3.81)
+				(end -5.08 3.048)
 				(stroke
 					(width 0)
 					(type default)
@@ -147,19 +147,7 @@
 			)
 			(polyline
 				(pts
-					(xy -5.08 1.778) (xy -5.08 -6.096)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -1.27) (xy -3.81 -2.794)
+					(xy -5.08 3.048) (xy -5.08 -6.096)
 				)
 				(stroke
 					(width 0)
@@ -171,7 +159,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -2.032) (xy -5.08 -2.032)
+					(xy -3.81 0) (xy -3.81 -1.524)
 				)
 				(stroke
 					(width 0)
@@ -183,7 +171,19 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -2.794) (xy -2.54 -1.27) (xy -3.81 -2.032) (xy -2.54 -2.794)
+					(xy -3.81 -0.762) (xy -5.08 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.524) (xy -2.54 0) (xy -3.81 -0.762) (xy -2.54 -1.524)
 				)
 				(stroke
 					(width 0)
@@ -194,7 +194,7 @@
 				)
 			)
 			(circle
-				(center -0.762 -2.032)
+				(center -0.762 -0.762)
 				(radius 0.508)
 				(stroke
 					(width 0)
@@ -230,7 +230,7 @@
 			)
 			(polyline
 				(pts
-					(xy 1.27 -0.762) (xy 1.27 1.016)
+					(xy 1.27 0.508) (xy 1.27 2.286)
 				)
 				(stroke
 					(width 0)
@@ -253,7 +253,7 @@
 				)
 			)
 			(circle
-				(center 3.302 -2.032)
+				(center 3.302 -0.762)
 				(radius 0.508)
 				(stroke
 					(width 0)
@@ -265,7 +265,7 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 -0.762) (xy -1.27 -0.762)
+					(xy 3.81 0.508) (xy -1.27 0.508)
 				)
 				(stroke
 					(width 0)
@@ -277,7 +277,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.842 2.54) (xy -2.794 2.54) (xy -5.842 2.54)
+					(xy 5.842 3.81) (xy -2.794 3.81) (xy -5.842 3.81)
 				)
 				(stroke
 					(width 0)
@@ -290,7 +290,7 @@
 		)
 		(symbol "FrameworkOneKeyModule_1_1"
 			(circle
-				(center -5.08 -2.032)
+				(center -5.08 -0.762)
 				(radius 0.254)
 				(stroke
 					(width 0)
@@ -327,6 +327,30 @@
 			)
 			(polyline
 				(pts
+					(xy 0.508 -2.54) (xy 2.794 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -5.08) (xy 0.508 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 0.508 -5.08) (xy 2.794 -5.08)
 				)
 				(stroke
@@ -335,6 +359,17 @@
 				)
 				(fill
 					(type none)
+				)
+			)
+			(circle
+				(center 0.508 -5.08)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
 				)
 			)
 			(polyline
@@ -351,7 +386,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 2.54) (xy 5.08 -2.032)
+					(xy 5.08 3.81) (xy 5.08 -0.762)
 				)
 				(stroke
 					(width 0)
@@ -362,7 +397,7 @@
 				)
 			)
 			(circle
-				(center 5.08 2.54)
+				(center 5.08 3.81)
 				(radius 0.254)
 				(stroke
 					(width 0)
@@ -373,7 +408,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 2.54 0)
+				(at -12.7 3.81 0)
 				(length 2.54)
 				(name "ROW"
 					(effects
@@ -464,7 +499,7 @@
 				)
 			)
 			(pin passive line
-				(at 12.7 2.54 180)
+				(at 12.7 3.81 180)
 				(length 2.54)
 				(name "ROW"
 					(effects
@@ -482,7 +517,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -5.08 180)
+				(at 12.7 -2.54 180)
 				(length 2.54)
 				(name "LED_5V"
 					(effects
@@ -502,7 +537,6 @@
 			(pin power_in line
 				(at 12.7 -5.08 180)
 				(length 2.54)
-				(hide yes)
 				(name "LED_5V"
 					(effects
 						(font
