@@ -66,6 +66,50 @@
       ],
       "drc_exclusions": [
         [
+          "courtyards_overlap|62370000|173250943|1200802b-8375-46e3-9e38-a7ba83b57bd6|780af0df-7182-4740-899d-135e7571518c",
+          ""
+        ],
+        [
+          "courtyards_overlap|62771212|150242000|4c7b3157-dda8-47a3-9212-4e9a9b7b5204|721f2ed9-b3ef-4aa4-9bc9-3dc3c127b631",
+          ""
+        ],
+        [
+          "courtyards_overlap|62845000|146205000|721f2ed9-b3ef-4aa4-9bc9-3dc3c127b631|9a39b63e-1e82-4432-89c5-9ea59bd057b6",
+          ""
+        ],
+        [
+          "courtyards_overlap|66207500|146675000|eaa7bb9a-235f-4cc3-8d25-826a11e7a8f0|fa9c7171-b019-4b2b-9fc0-d366d33d5a8f",
+          ""
+        ],
+        [
+          "courtyards_overlap|68842500|154875000|2b9c24b0-b464-4a73-8538-2c27f2092dac|e88a4e1d-ec5b-4903-a9f0-af6a4a63cb5d",
+          ""
+        ],
+        [
+          "courtyards_overlap|69258000|151402000|230b61f1-c11e-4b18-9004-d4e7385a8bc3|d37c16c4-09f5-469d-ad3c-9e37754434af",
+          ""
+        ],
+        [
+          "courtyards_overlap|70708000|143217000|230b61f1-c11e-4b18-9004-d4e7385a8bc3|b55e014e-9401-494d-aaad-11367e8a1b01",
+          ""
+        ],
+        [
+          "courtyards_overlap|71460000|174709417|780af0df-7182-4740-899d-135e7571518c|b020fc63-bc15-4402-a78c-353a4de52bdb",
+          ""
+        ],
+        [
+          "courtyards_overlap|71925000|151402000|230b61f1-c11e-4b18-9004-d4e7385a8bc3|42d00369-d5c1-41f2-b5a4-f28c6b88e6ab",
+          ""
+        ],
+        [
+          "courtyards_overlap|79182500|146875000|060b81e0-66a8-43bf-9ede-c01e44cfb2aa|4742f884-dce7-4552-aa35-9af9e1ec31e5",
+          ""
+        ],
+        [
+          "silk_overlap|74625000|156412000|65dbf151-2c4a-45da-9f48-d6febc73c961|ce4d54a5-d0e8-4d23-8432-9f7cd05359d9",
+          ""
+        ],
+        [
           "unconnected_items|61100000|129670000|0aba517a-b6ae-4aab-af0d-576129efb95c|ef3d4911-4d52-4c8a-ae6f-fa481eaf0ca0",
           ""
         ],
@@ -86,7 +130,11 @@
           ""
         ],
         [
-          "unconnected_items|78700000|79670000|d49a0eee-3cb0-4d15-ac41-023baf728730|14ac8f9c-7bf8-47c3-bb76-ec903c64f562",
+          "unconnected_items|78700000|122270000|89f833c7-9864-4de5-9645-bdc7f9a709ba|16dd777e-1bfe-465d-9ade-699249a1ec0d",
+          ""
+        ],
+        [
+          "unconnected_items|78700000|79670000|d49a0eee-3cb0-4d15-ac41-023baf728730|1e05f206-9748-417e-864f-586611f0a1de",
           ""
         ],
         [
