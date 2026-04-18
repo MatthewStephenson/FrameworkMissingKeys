@@ -129,7 +129,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../../../../Downloads/springadapter_gerbers/")
+			(outputdirectory "FrameworkMissingKeys-v0.1")
 		)
 	)
 	(net 0 "")
@@ -6849,7 +6849,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at -0.903 -1.2 270)
 			(layer "B.SilkS")
 			(uuid "96b60b18-ae6e-42e1-aed5-ef3b457e7940")
@@ -8097,7 +8097,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at -0.175 2.45 180)
 			(layer "B.SilkS")
 			(uuid "b2acfda3-1fe9-42de-a516-58083519a99c")
@@ -8312,13 +8312,14 @@
 		(descr "SON, 8 Pin (https://www.winbond.com/resource-files/w25q16jv%20spi%20revh%2004082019%20plus.pdf), generated with kicad-footprint-generator ipc_noLead_generator.py")
 		(tags "SON NoLead")
 		(property "Reference" "U1"
-			(at 2.794 -0.635 180)
+			(at -0.553 0.147 90)
 			(layer "B.SilkS")
 			(uuid "006fbb02-647e-4305-bde3-fa1227b9ca85")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 0.6 0.6)
+					(thickness 0.1)
+					(bold yes)
 				)
 				(justify mirror)
 			)
@@ -12791,7 +12792,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 0 -1.43 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13222,7 +13223,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 3.402 0.005 0)
 			(layer "B.SilkS")
 			(uuid "ebe1a5c8-081f-4fa2-a186-0d6105e75272")
@@ -13652,7 +13653,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 3.65 -1.35 0)
 			(layer "B.SilkS")
 			(uuid "bd84136c-5ad5-49e1-92b7-ce47a33efe8b")
@@ -14907,6 +14908,80 @@
 			(at 47.75 147.4 90)
 			(layer "Dwgs.User")
 			(uuid "ab14ec0c-c500-4110-ab62-2bd470bddc02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "2d9d6b4b-cc93-4b3a-b7d7-1c1ade9b0d62")
+		(pts
+			(xy 50.014316 181) (xy 50.292893 50)
+		)
+		(height -3.564316)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 1)
+			(precision 4)
+		)
+		(style
+			(thickness 0.15)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "131.0000 mm"
+			(at 45.3 115.5 90)
+			(layer "Cmts.User")
+			(uuid "2d9d6b4b-cc93-4b3a-b7d7-1c1ade9b0d62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "be4e0ef4-75e3-43a6-b621-b0277493466e")
+		(pts
+			(xy 83.8 50) (xy 50 50)
+		)
+		(height -4.1)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 1)
+			(precision 4)
+		)
+		(style
+			(thickness 0.15)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "33.8000 mm"
+			(at 66.9 44.75 0)
+			(layer "Cmts.User")
+			(uuid "be4e0ef4-75e3-43a6-b621-b0277493466e")
 			(effects
 				(font
 					(size 1 1)
@@ -19374,14 +19449,6 @@
 		(uuid "2b0ef068-86e2-4231-8e40-e9bf39692391")
 	)
 	(segment
-		(start 51.363524 137.4)
-		(end 51.363524 137.663524)
-		(width 0.3048)
-		(layer "B.Cu")
-		(net 26)
-		(uuid "30b4b2db-7da3-4518-9391-96bd0871639b")
-	)
-	(segment
 		(start 51.363524 142.359509)
 		(end 51.363524 137.4)
 		(width 0.3048)
@@ -19910,14 +19977,6 @@
 		(uuid "aa58e3ca-0472-46cb-b1be-9fa1e9d94338")
 	)
 	(segment
-		(start 70.799 143.8945)
-		(end 70.799 143.25)
-		(width 0.1524)
-		(layer "B.Cu")
-		(net 43)
-		(uuid "1752bd5a-d63f-4595-b60e-95fea5714e4f")
-	)
-	(segment
 		(start 69.35 141.75)
 		(end 67.1 139.5)
 		(width 0.1524)
@@ -19940,14 +19999,6 @@
 		(layer "B.Cu")
 		(net 43)
 		(uuid "3a0f4304-1594-4019-b516-fa48ef363ccf")
-	)
-	(segment
-		(start 70.799 143.25)
-		(end 70.799 143.001)
-		(width 0.1524)
-		(layer "B.Cu")
-		(net 43)
-		(uuid "63a0cdcb-1713-4e2b-820d-81fece192fb7")
 	)
 	(segment
 		(start 70.799 143.8945)

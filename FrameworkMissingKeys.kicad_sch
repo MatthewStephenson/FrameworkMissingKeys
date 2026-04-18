@@ -8924,7 +8924,7 @@
 				)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 99.06 167.64 0)
 			(effects
 				(font
@@ -12112,7 +12112,7 @@
 				)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 99.06 173.99 0)
 			(effects
 				(font
@@ -13264,7 +13264,7 @@
 				)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 99.06 154.94 0)
 			(effects
 				(font
@@ -13330,7 +13330,7 @@
 				)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 99.06 180.34 0)
 			(effects
 				(font
@@ -14183,7 +14183,7 @@
 				)
 			)
 		)
-		(property "Value" "TVS"
+		(property "Value" "CPDU5V0"
 			(at 99.06 161.29 0)
 			(effects
 				(font
